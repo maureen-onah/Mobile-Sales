@@ -7,7 +7,9 @@
 - [SQL Queries](#-sql-queries)
 - [Profile](#--profile)
 
-## 📖 Project Overview  This project analyzes mobile phone sales data sourced from Kaggle.  
+## 📖Project Overview  
+
+This project analyzes mobile phone sales data sourced from Kaggle.  
 The goal is to uncover customer purchasing trends, payment preferences, and product performance across different demographics and locations.  
 The analysis highlights key trends in customer preferences, sales volume distribution, and regional performance metrics.
 SQL was used for querying and cleaning raw data, while Excel supported quick summaries and visualizations.
