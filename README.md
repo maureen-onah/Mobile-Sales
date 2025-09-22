@@ -13,6 +13,7 @@ The analysis highlights key trends in customer preferences, sales volume distrib
 SQL was used for querying and cleaning raw data, while Excel supported quick summaries and visualizations.
 Power BI brought all insights together in an interactive dashboard, enabling deeper exploration and decision-making.
 
+
 ---
 
 ## Dataset Overview  
@@ -62,6 +63,7 @@ FROM mobile_sales
 GROUP BY Brand
 ORDER BY HighestPrice DESC;
 
+```
 
 
 
